@@ -1,0 +1,6 @@
+{
+  "name": "TrafficVision AI — Penghitung Kendaraan & Pengukur Kepadatan Jalan Raya",
+  "description": "Aplikasi Computer Vision real-time di browser berbasis TensorFlow.js dan COCO-SSD (MobileNetV2-SSD) untuk menghitung kendaraan, menghitung Skor SMP, dan mencatat log kepadatan ke Google Sheets.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
